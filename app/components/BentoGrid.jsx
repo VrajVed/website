@@ -45,7 +45,7 @@ const BentoGrid = () => {
               <p className='text-sm p-4'>
                 I have lots and lots of hobbies and sometime's its hard to manage everything.
                 My motto is to learn something new everyday, solving real life problems through code,
-                one line at a time.
+                one line at a time. I also love to watch anime, play games and draw in my free time.
               </p>
             </div>  
           </motion.div>
