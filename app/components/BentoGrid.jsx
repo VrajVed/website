@@ -6,8 +6,9 @@ import React from 'react'
 import Navbar from './Navbar';
 import { TfiLinkedin } from "react-icons/tfi";
 import { RiTwitterXFill, RiNextjsFill, RiTailwindCssFill } from "react-icons/ri";
-import { FaYoutube, FaGithub, FaReact } from "react-icons/fa";
-import { SiKofi, SiMongodb } from "react-icons/si";
+import { FaYoutube, FaGithub, FaReact, FaNodeJs, FaPython, FaGitAlt } from "react-icons/fa";
+import { SiKofi, SiMongodb, SiExpress } from "react-icons/si";
+import { VscVscode } from "react-icons/vsc";
 
 const BentoGrid = () => {
 
@@ -28,7 +29,7 @@ const BentoGrid = () => {
               <h className='text-2xl'>Hey there, I'm <span className='font-bold'>Vraj Ved</span></h>
               <p className=''>- A forever learner familiar in many in-demand technologies,</p>
               <p className=''>- A passionate FullStack Developer interested in all things computers.</p>
-              <a href='https://drive.google.com/file/d/1lWtWLmpp-31Zu85r-WV9CjsXlV2qtQ73/view?usp=sharing' target='_blank' className='flex cursor-pointer mt-10 p-4 text-xs bg-amber-50 mt-4 flex rounded-md cursor-pointer'>Download my Resume <LuExternalLink className='ml-2' /></a>
+              <a href='https://drive.google.com/file/d/1lWtWLmpp-31Zu85r-WV9CjsXlV2qtQ73/view?usp=sharing' target='_blank' className=' text-center flex cursor-pointer mt-10 p-4 text-xs bg-amber-50 mt-4 flex rounded-md cursor-pointer' >Download my Resume <LuExternalLink className='ml-2' /></a>
             </div>
           </motion.div>
           <motion.div className='col-span-4 row-span-1 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center gap-5 text-2xl'>
@@ -39,7 +40,7 @@ const BentoGrid = () => {
             <a href='https://www.youtube.com/@HotPlate-123' target='_blank' className='text-black'><FaYoutube /></a>
             <a href='https://ko-fi.com/hotplate' target='_blank' className='text-black'><SiKofi /></a>
           </motion.div>
-          <motion.div className='col-span-3 row-span-3 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center'>
+          <motion.div className='col-span-3 row-span-3 bg-neutral backdrop-blur-md border-2  rounded-3xl flex justify-center items-center'>
             <div className='flex flex-col items-center'>
               <p className='text-xl p-4'>Self Taught Programmer, Artist, Designer</p>
               <p className='text-sm p-4'>
@@ -54,13 +55,19 @@ const BentoGrid = () => {
             <p className='flex items-center p-2'><RiNextjsFill className='mr-1' /> Next JS</p>
             <p className='flex items-center p-2'><SiMongodb className='mr-1' /> MongoDb</p>
             <p className='flex items-center p-2'><RiTailwindCssFill className='mr-1' /> Tailwind CSS</p>
+            <p className='flex items-center p-2'><FaNodeJs className='mr-1' /> Node JS</p>
+            <p className='flex items-center p-2'><SiExpress className='mr-1' /> Express JS</p>
+            <p className='flex items-center p-2'><FaPython className='mr-1' /> Python</p>
+            <p className='flex items-center p-2'><FaGitAlt className='mr-1' /> Git</p>
+            <p className='flex items-center p-2'><VscVscode className='mr-1' /> VS Code</p>
           </motion.div>
           <motion.div
             className='col-span-4 row-span-2 col-start-4 row-start-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center cursor-pointer'
             onClick={handleClick}
             whileHover={{}}
           >
-            Projects
+            <h1 className=''>Projects:</h1>
+            <p></p>
           </motion.div>
           <motion.div className='col-span-10 row-span-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center'>
             GitHub
