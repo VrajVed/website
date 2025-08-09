@@ -24,7 +24,7 @@ const BentoGrid = () => {
       <Navbar/>
       <div className='rounded-full pointer-events-none z-0 bg-white
                           sm:w-[408px] sm:h-[408px] sm:top-[100px]
-                          md:w-[500px] md:h-[500px] md:top-[-250px] md:right-[-200px]
+                          md:w-[500px] md:h-[500px] md:top-[-250px] md:right-[100px]
                           absolute blur-[100px]'/>
       <div className='h-screen w-full flex justify-center items-center p-30 z-50'>
         <div className='grid h-full w-full grid-cols-10 grid-rows-5 gap-4'>
