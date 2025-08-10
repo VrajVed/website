@@ -9,6 +9,7 @@ import { RiTwitterXFill, RiNextjsFill, RiTailwindCssFill } from "react-icons/ri"
 import { FaYoutube, FaGithub, FaReact, FaNodeJs, FaPython, FaGitAlt } from "react-icons/fa";
 import { SiKofi, SiMongodb, SiExpress, SiObsidian } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
+import { CgArrowTopRightO } from "react-icons/cg";
 import Marquee from 'react-fast-marquee';
 
 const BentoGrid = () => {
@@ -129,8 +130,7 @@ const BentoGrid = () => {
             </ul>
           </motion.div>
           <motion.div 
-            className='col-span-3 row-span-3 bg-neutral backdrop-blur-md border-2  rounded-3xl flex justify-center items-center cursor-pointer'
-            onClick={()=>{window.location.href='/about'}}
+            className='col-span-3 row-span-3 bg-neutral backdrop-blur-md border-2  rounded-3xl flex justify-center flex-wrap'
             whileHover={{
               scale: 1.05,
               transition: {
@@ -138,9 +138,11 @@ const BentoGrid = () => {
                 type: "spring",
                 stiffness: 200
               },
-              boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
+              boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)",
+
             }}
           >
+            <h1 className='text-xl font-regular m-auto'>About Me</h1>
             <div className='flex flex-col items-center'>
               <p className='text-xl p-4'>Self Taught Programmer, Artist, Designer</p>
               <p className='text-sm p-4'>
@@ -148,7 +150,8 @@ const BentoGrid = () => {
                 My motto is to learn something new everyday, solving real life problems through code,
                 one line at a time. I also love to watch anime, play games and draw in my free time.
               </p>
-            </div>  
+            </div>
+            <Link href='/about' className='flex items-center gap-3 p-2 ml-40 mb-2 rounded-md cursor-pointer text-xs bg-amber-50'>Know More <CgArrowTopRightO /></Link>
           </motion.div>
           <motion.div 
             className=' col-span-7 row-span-1 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center'
@@ -209,9 +212,9 @@ const BentoGrid = () => {
               <p className='text-xs'>I hone my skills through consistent contributions to open-source projects and personal repositories.</p>
             </div>
             <div className='flex flex-col mr-10'>
-              <img src="https://ghchart.rshah.org/VrajVed" alt="VrajVed's Github chart" className='' />
+              <img src="https://ghchart.rshah.org/VrajVed" alt="VrajVed's Github chart" className='saturate h-auto' />
             </div>
-              <img src="https://github-readme-stats.vercel.app/api?username=VrajVed&theme=transparent&show_icons=true" alt="VrajVed's Github stats" className='h-28' />
+              <img src="https://github-readme-stats.vercel.app/api?username=VrajVed&theme=transparent&hide_border=true&&show_icons=true" alt="VrajVed's Github stats" className='h-28 grayscale' />
           </motion.div>
         </div>
       </div>
