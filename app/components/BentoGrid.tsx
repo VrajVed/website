@@ -28,7 +28,18 @@ const BentoGrid = () => {
                           absolute blur-[100px]'/>
       <div className='h-screen w-full flex justify-center items-center p-30 z-50'>
         <div className='grid h-full w-full grid-cols-10 grid-rows-5 gap-4'>
-          <motion.div className='col-span-3 row-span-4 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center hover:shadow-lg '>
+          <motion.div 
+            className='col-span-3 row-span-4 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center'
+            whileHover={{
+              scale: 1.05,
+              transition: {
+                duration: 0.2,
+                type: "spring",
+                stiffness: 200
+              },
+              boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
+            }}
+          >
             <div className='p-4'>
               <img src="./assets/hotplate.png" className="rounded-[50%] w-30 h-30 m-10 " />
               <h1 className='text-2xl'>Hey there, I'm <span className='font-bold'>Vraj Ved</span></h1>
@@ -37,7 +48,18 @@ const BentoGrid = () => {
               <a href='https://drive.google.com/file/d/1lWtWLmpp-31Zu85r-WV9CjsXlV2qtQ73/view?usp=sharing' target='_blank' className=' text-center flex cursor-pointer mt-10 p-4 text-xs bg-amber-50 mt-4 flex rounded-md cursor-pointer' >Download my Resume <LuExternalLink className='ml-2' /></a>
             </div>
           </motion.div>
-          <motion.div className='col-span-4 row-span-1 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center gap-5 text-2xl'>
+          <motion.div 
+            className='col-span-4 row-span-1 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center gap-5 text-2xl'
+            whileHover={{
+              scale: 1.05,
+              transition: {
+                duration: 0.2,
+                type: "spring",
+                stiffness: 200
+              },
+              boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
+            }}
+          >
             <p className='text-xl'>Important Links:</p>
             <a href='https://www.linkedin.com/in/vraj-ved-023ba5318/' target='_blank' className='text-black'><TfiLinkedin /></a>
             <a href='https://x.com/VrajVed35376' target='_blank' className='text-black'><RiTwitterXFill /></a>
@@ -48,6 +70,15 @@ const BentoGrid = () => {
           <motion.div 
             className='col-span-3 row-span-3 bg-neutral backdrop-blur-md border-2  rounded-3xl flex justify-center items-center cursor-pointer'
             onClick={()=>{window.location.href='/about'}}
+            whileHover={{
+              scale: 1.05,
+              transition: {
+                duration: 0.2,
+                type: "spring",
+                stiffness: 200
+              },
+              boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
+            }}
           >
             <div className='flex flex-col items-center'>
               <p className='text-xl p-4'>Self Taught Programmer, Artist, Designer</p>
@@ -58,7 +89,18 @@ const BentoGrid = () => {
               </p>
             </div>  
           </motion.div>
-          <motion.div className=' col-span-7 row-span-1 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center'>
+          <motion.div 
+            className=' col-span-7 row-span-1 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center'
+            whileHover={{
+              scale: 1.05,
+              transition: {
+                duration: 0.2,
+                type: "spring",
+                stiffness: 200
+              },
+              boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
+            }}
+          >
             <Marquee className='flex flex-col items-center' autoFill={true} speed={50}>
               <p className='flex items-center p-2 rounded-md'><FaReact className='mr-1.5' /> React JS</p>
               <p className='flex items-center p-2 rounded-md'><RiNextjsFill className='mr-1.5' /> Next JS</p>
@@ -75,12 +117,37 @@ const BentoGrid = () => {
           <motion.div
             className='col-span-4 row-span-2 col-start-4 row-start-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center cursor-pointer'
             onClick={()=>{window.location.href='/projects'}}
+            whileHover={{
+              scale: 1.05,
+              transition: {
+                duration: 0.2,
+                type: "spring",
+                stiffness: 200
+              },
+              boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
+            }}
           >
             <h1 className=''>Projects:</h1>
             <p></p>
           </motion.div>
-          <motion.div className='col-span-10 row-span-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center'>
-            GitHub
+
+          {/* FIX THIS BRUH*/}
+          <motion.div 
+            className='col-span-10 row-span-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center' whileHover={{
+              scale: 1.05,
+              transition: {
+                duration: 0.2,
+                type: "spring",
+                stiffness: 200
+              },
+              boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
+            }}
+          >
+            <h1 className='font-bold'>GitHub</h1>
+            <div className='flex flex-col mr-10'>
+              <img src="https://ghchart.rshah.org/VrajVed" alt="VrajVed's Github chart" className='' />
+            </div>
+              <img src="https://github-readme-stats.vercel.app/api?username=VrajVed&theme=transparent&show_icons=true" alt="VrajVed's Github stats" className='h-28' />
           </motion.div>
         </div>
       </div>
