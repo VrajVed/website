@@ -61,11 +61,72 @@ const BentoGrid = () => {
             }}
           >
             <p className='text-xl'>Important Links:</p>
-            <a href='https://www.linkedin.com/in/vraj-ved-023ba5318/' target='_blank' className='text-black'><TfiLinkedin /></a>
-            <a href='https://x.com/VrajVed35376' target='_blank' className='text-black'><RiTwitterXFill /></a>
-            <a href='https://github.com/VrajVed' target='_blank' className='text-black'><FaGithub /></a>
-            <a href='https://www.youtube.com/@HotPlate-123' target='_blank' className='text-black'><FaYoutube /></a>
-            <a href='https://ko-fi.com/hotplate' target='_blank' className='text-black'><SiKofi /></a>
+            <ul className='flex gap-4'>
+              <motion.li
+                whileHover={{
+                  scale: 1.5,
+                  transition: {
+                  duration: 0.2,
+                  type: "spring",
+                  stiffness: 200
+                },
+                translateY: '-10px'
+                
+              }}
+              > 
+                <a href='https://www.linkedin.com/in/vraj-ved-023ba5318/' target='_blank' className='text-black'><TfiLinkedin /></a>
+              </motion.li>
+              <motion.li
+                whileHover={{
+                  scale: 1.5,
+                  transition: {
+                    duration: 0.2,
+                    type: "spring",
+                    stiffness: 200
+                  },
+                  translateY: '-10px'
+                }}
+                >
+                  <a href='https://x.com/VrajVed35376' target='_blank' className='text-black'><RiTwitterXFill /></a>
+                </motion.li>
+              <motion.li 
+                whileHover={{
+                  scale: 1.5,
+                  transition: {
+                    duration: 0.2,
+                    type: "spring",
+                    stiffness: 200
+                  },
+                  translateY: '-10px'
+                }}>
+                  <a href='https://github.com/VrajVed' target='_blank' className='text-black'><FaGithub /></a>
+                </motion.li>
+              <motion.li 
+                whileHover={{
+                  scale: 1.5,
+                  transition: {
+                    duration: 0.2,
+                    type: "spring",
+                    stiffness: 200
+                  },
+                  translateY: '-10px'
+                }}
+              >
+                <a href='https://www.youtube.com/@HotPlate-123' target='_blank' className='text-black'><FaYoutube /></a>
+              </motion.li>
+              <motion.li
+                whileHover={{
+                  scale: 1.5,
+                  transition: {
+                    duration: 0.2,
+                    type: "spring",
+                    stiffness: 200
+                  },
+                  translateY: '-10px'
+                }}>
+                  <a href='https://ko-fi.com/hotplate' target='_blank' className='text-black'><SiKofi /></a>
+                </motion.li>
+            </ul>
           </motion.div>
           <motion.div 
             className='col-span-3 row-span-3 bg-neutral backdrop-blur-md border-2  rounded-3xl flex justify-center items-center cursor-pointer'
@@ -143,7 +204,10 @@ const BentoGrid = () => {
               boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
             }}
           >
-            <h1 className='font-bold'>GitHub</h1>
+            <div className='p-5'>
+              <h1 className='font-bold mr-10'>GitHub Contributions:</h1>
+              <p className='text-xs'>I hone my skills through consistent contributions to open-source projects and personal repositories.</p>
+            </div>
             <div className='flex flex-col mr-10'>
               <img src="https://ghchart.rshah.org/VrajVed" alt="VrajVed's Github chart" className='' />
             </div>
