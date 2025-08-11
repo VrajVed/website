@@ -46,7 +46,7 @@ const BentoGrid = () => {
               <h1 className='text-2xl'>Hey there, I'm <span className='font-bold'>Vraj Ved</span></h1>
               <p className=''>- A forever learner familiar in many in-demand technologies,</p>
               <p className=''>- A passionate FullStack Developer interested in all things computers.</p>
-              <a href='https://drive.google.com/file/d/1lWtWLmpp-31Zu85r-WV9CjsXlV2qtQ73/view?usp=sharing' target='_blank' className=' text-center flex cursor-pointer mt-10 p-4 text-xs bg-amber-50 mt-4 flex rounded-md cursor-pointer' >Download my Resume <LuExternalLink className='ml-2' /></a>
+              <a href='https://drive.google.com/file/d/1lWtWLmpp-31Zu85r-WV9CjsXlV2qtQ73/view?usp=sharing' target='_blank' className=' text-center flex cursor-pointer mt-10 p-4 text-xs bg-violet-400/80 mt-4 flex rounded-md cursor-pointer' >Download my Resume <LuExternalLink className='ml-2' /></a>
             </div>
           </motion.div>
           <motion.div 
@@ -151,7 +151,7 @@ const BentoGrid = () => {
                 one line at a time. I also love to watch anime, play piano, play videogames, workout and draw in my free time.
               </p>
             </div>
-            <Link href='/about' className='flex items-center gap-3 p-2 ml-40 mb-2 rounded-md cursor-pointer text-xs bg-amber-50'>Know More <CgArrowTopRightO /></Link>
+            <Link href='/about' className='flex items-center gap-3 p-2 ml-40 mb-2 rounded-md cursor-pointer text-xs bg-violet-400/80'>Know More <CgArrowTopRightO /></Link>
           </motion.div>
           <motion.div 
             className=' col-span-7 row-span-1 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center'
