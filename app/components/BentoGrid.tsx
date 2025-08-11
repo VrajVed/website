@@ -61,8 +61,8 @@ const BentoGrid = () => {
               boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
             }}
           >
-            <p className='text-xl'>Important Links:</p>
-            <ul className='flex gap-4'>
+            <p className='text-xl p-4'>Important Links:</p>
+            <ul className='flex gap-4 p-2'>
               <motion.li
                 whileHover={{
                   scale: 1.5,
@@ -142,13 +142,13 @@ const BentoGrid = () => {
 
             }}
           >
-            <h1 className='text-xl font-regular m-auto'>About Me</h1>
+            <h1 className='text-xl font-regular m-auto underline flex-1/2 p-4'>About Me</h1>
             <div className='flex flex-col items-center'>
-              <p className='text-xl p-4'>Self Taught Programmer, Artist, Designer</p>
+              <p className='text-xl p-4 font-semibold'>Self Taught Programmer, Artist, Designer</p>
               <p className='text-sm p-4'>
-                I have lots and lots of hobbies and sometime's its hard to manage everything.
+                I am passionate about exploring a wide variety of interests.
                 My motto is to learn something new everyday, solving real life problems through code,
-                one line at a time. I also love to watch anime, play games and draw in my free time.
+                one line at a time. I also love to watch anime, play piano, play videogames, workout and draw in my free time.
               </p>
             </div>
             <Link href='/about' className='flex items-center gap-3 p-2 ml-40 mb-2 rounded-md cursor-pointer text-xs bg-amber-50'>Know More <CgArrowTopRightO /></Link>
