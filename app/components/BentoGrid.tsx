@@ -204,7 +204,7 @@ const BentoGrid = () => {
             </Marquee>
           </motion.div>
           <motion.div
-            className='col-span-4 row-span-2 col-start-4 row-start-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center cursor-pointer'
+            className='col-span-4 row-span-2 col-start-4 row-start-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex-wrap justify-center items-center cursor-pointer'
             onClick={()=>{window.location.href='/projects'}}
             whileHover={{
               scale: 1.05,
@@ -216,8 +216,10 @@ const BentoGrid = () => {
               boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
             }}
           >
-            <h1 className=''>Projects:</h1>
+            <h1 className=''></h1>
             <p></p>
+
+            <iframe data-testid="embed-iframe" width={"100%"} height={"152"} src="https://open.spotify.com/embed/track/5EaJwr94MNH1e31Zf9pyWj?utm_source=generator" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
           </motion.div>
 
           {/* FIX THIS BRUH*/}
