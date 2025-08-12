@@ -11,6 +11,7 @@ import { SiKofi, SiMongodb, SiExpress, SiObsidian } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 import { CgArrowTopRightO } from "react-icons/cg";
 import Marquee from 'react-fast-marquee';
+import { Typewriter } from 'react-simple-typewriter';
 
 const BentoGrid = () => {
 
@@ -155,7 +156,7 @@ const BentoGrid = () => {
           >
             <h1 className='text-xl font-regular m-auto underline flex-1/2 p-4'>About Me</h1>
             <div className='flex flex-col items-center'>
-              <p className='text-xl p-3 font-semibold'>Self Taught Programmer, Artist, Designer</p>
+              <p className='text-xl p-3 font-semibold'>Self Taught <Typewriter words={['Programmer.', 'Artist.', 'Designer.']} deleteSpeed={50} loop={0} delaySpeed={1500} cursor typeSpeed={80}/></p>
               <p className='text-sm p-4'>
                 I am passionate about exploring a wide variety of interests.
                 My motto is to learn something new everyday, solving real life problems through code,
