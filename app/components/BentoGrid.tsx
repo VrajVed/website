@@ -46,7 +46,18 @@ const BentoGrid = () => {
               <h1 className='text-2xl'>Hey there, I'm <span className='font-bold'>Vraj Ved</span></h1>
               <p className=''>- A forever learner familiar in many in-demand technologies,</p>
               <p className=''>- A passionate FullStack Developer interested in all things computers.</p>
-              <a href='https://drive.google.com/file/d/1lWtWLmpp-31Zu85r-WV9CjsXlV2qtQ73/view?usp=sharing' target='_blank' className=' text-center flex cursor-pointer mt-10 p-4 text-xs bg-violet-400/80 mt-4 flex rounded-md cursor-pointer' >Download my Resume <LuExternalLink className='ml-2' /></a>
+              <motion.a 
+                href='https://drive.google.com/file/d/1lWtWLmpp-31Zu85r-WV9CjsXlV2qtQ73/view?usp=sharing' target='_blank' className=' text-center flex cursor-pointer mt-10 p-4 text-xs bg-violet-400/80 mt-4 flex rounded-md cursor-pointer' 
+                whileHover={{
+                  translateY: '-10px',
+                  transition: {
+                    duration: 0.2,
+                    type: "tween",
+                    stiffness: 200
+                  },
+                  boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
+                }}
+              >Download my Resume <LuExternalLink className='ml-2' /></motion.a>
             </div>
           </motion.div>
           <motion.div 
@@ -144,14 +155,28 @@ const BentoGrid = () => {
           >
             <h1 className='text-xl font-regular m-auto underline flex-1/2 p-4'>About Me</h1>
             <div className='flex flex-col items-center'>
-              <p className='text-xl p-4 font-semibold'>Self Taught Programmer, Artist, Designer</p>
+              <p className='text-xl p-3 font-semibold'>Self Taught Programmer, Artist, Designer</p>
               <p className='text-sm p-4'>
                 I am passionate about exploring a wide variety of interests.
                 My motto is to learn something new everyday, solving real life problems through code,
                 one line at a time. I also love to watch anime, play piano, play videogames, workout and draw in my free time.
               </p>
             </div>
-            <Link href='/about' className='flex items-center gap-3 p-2 ml-40 mb-2 rounded-md cursor-pointer text-xs bg-violet-400/80'>Know More <CgArrowTopRightO /></Link>
+            <motion.a 
+              href='/about' 
+              className='flex items-center gap-3 p-3 ml-40 mb-3 rounded-md cursor-pointer text-xs bg-violet-400/80'
+              whileHover={{
+                translateY: '-10px',
+                transition: {
+                  duration: 0.2,
+                  type: "tween",
+                  stiffness: 200
+                },
+                boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
+              }}
+            >
+              Know More <CgArrowTopRightO />
+            </motion.a>
           </motion.div>
           <motion.div 
             className=' col-span-7 row-span-1 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center'
