@@ -15,7 +15,7 @@ import { Typewriter } from 'react-simple-typewriter';
 
 const BentoGrid = () => {
 
-  
+
   const handleClick = () => {
     console.log("Clicked on Projects");
   };
@@ -218,6 +218,8 @@ const BentoGrid = () => {
             }}
           >
             <h1>Projects:</h1>
+
+            
           </motion.div>
 
           {/* FIX THIS BRUH*/}
