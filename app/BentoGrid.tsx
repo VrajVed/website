@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { motion } from 'motion/react';
 import { LuExternalLink } from "react-icons/lu";
 import React from 'react'
-import Navbar from './Navbar';
+// import Navbar from './components/Navbar';
 import { TfiLinkedin } from "react-icons/tfi";
 import { RiTwitterXFill, RiNextjsFill, RiTailwindCssFill } from "react-icons/ri";
 import { FaYoutube, FaGithub, FaReact, FaNodeJs, FaPython, FaGitAlt } from "react-icons/fa";
@@ -12,6 +12,12 @@ import { VscVscode } from "react-icons/vsc";
 import { CgArrowTopRightO } from "react-icons/cg";
 import Marquee from 'react-fast-marquee';
 import { Typewriter } from 'react-simple-typewriter';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "./components/ui/accordion"
 
 
 const BentoGrid = () => {
@@ -24,7 +30,7 @@ const BentoGrid = () => {
  
   return (
     <>
-      <Navbar/>
+      {/* <Navbar/> */}
       <div className='rounded-full pointer-events-none z-0 bg-white
                           sm:w-[408px] sm:h-[408px] sm:top-[100px]
                           md:w-[500px] md:h-[500px] md:top-[-250px] md:right-[100px]
@@ -164,7 +170,7 @@ const BentoGrid = () => {
                 one line at a time. I also love to watch anime, play piano, play videogames, workout and draw in my free time.
               </p>
             </div>
-            <motion.a 
+            {/* <motion.a 
               href='/about' 
               className='flex items-center gap-3 p-3 ml-40 mb-3 rounded-md cursor-pointer text-xs bg-violet-400/80'
               whileHover={{
@@ -178,7 +184,7 @@ const BentoGrid = () => {
               }}
             >
               Know More <CgArrowTopRightO />
-            </motion.a>
+            </motion.a> */}
           </motion.div>
           <motion.div 
             className=' col-span-7 row-span-1 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center'
@@ -207,7 +213,6 @@ const BentoGrid = () => {
           </motion.div>
           <motion.div
             className=' overflow-hidden col-span-4 row-span-2 col-start-4 row-start-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center cursor-pointer'
-            onClick={()=>{window.location.href='/projects'}}
             whileHover={{
               scale: 1.05,
               transition: {
@@ -218,8 +223,54 @@ const BentoGrid = () => {
               boxShadow: "0 10px 20px rgba(0, 0, 0, 0.2)"
             }}
           >
-            <h1>Projects:</h1>
-
+            <div className='w-full p-10'>
+              <h1 className='font-semibold text-xl underline'>Projects:</h1>
+              <Accordion
+                type="single"
+                collapsible
+                className="w-full"
+                defaultValue="item-1"
+              >
+                <AccordionItem value="item-1 p-10">
+                  <AccordionTrigger className='cursor-pointer'>URL Shortener</AccordionTrigger>
+                  <AccordionContent className="flex flex-col gap-4 text-balance">
+                    <p>
+                      Tech Stack: NEXT.JS, Node Js, Express JS, TailwindCSS, MongoDb
+                    </p>
+                    <p>
+                      A URL shortener connected to a database
+                    </p>
+                  </AccordionContent>
+                </AccordionItem>
+                <AccordionItem value="item-2">
+                  <AccordionTrigger className='cursor-pointer'>Quote of the day CLI</AccordionTrigger>
+                  <AccordionContent className="flex flex-col gap-4 text-balance ">
+                    <p>
+                      Tech Stack: Python
+                    </p>
+                    <p>
+                      A command-line interface that provides a new quote every time
+                      you run the programD.
+                    </p>
+                  </AccordionContent>
+                </AccordionItem>
+                <AccordionItem value="item-3">
+                  <AccordionTrigger className='cursor-pointer'>Return Policy</AccordionTrigger>
+                  <AccordionContent className="flex flex-col gap-4 text-balance">
+                    <p>
+                      We stand behind our products with a comprehensive 30-day return
+                      policy. If you&apos;re not completely satisfied, simply return the
+                      item in its original condition.
+                    </p>
+                    <p>
+                      Our hassle-free return process includes free return shipping and
+                      full refunds processed within 48 hours of receiving the returned
+                      item.
+                    </p>
+                  </AccordionContent>
+                </AccordionItem>
+              </Accordion>
+            </div>
             
           </motion.div>
 
