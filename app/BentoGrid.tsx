@@ -212,7 +212,7 @@ const BentoGrid = () => {
             </Marquee>
           </motion.div>
           <motion.div
-            className=' overflow-hidden col-span-4 row-span-2 col-start-4 row-start-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center cursor-pointer'
+            className=' overflow-hidden overflow-y-scroll col-span-4 row-span-2 col-start-4 row-start-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center cursor-pointer p-1'
             whileHover={{
               scale: 1.05,
               transition: {
@@ -255,17 +255,24 @@ const BentoGrid = () => {
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-3">
-                  <AccordionTrigger className='cursor-pointer'>Return Policy</AccordionTrigger>
+                  <AccordionTrigger className='cursor-pointer'>Aether AI landing page</AccordionTrigger>
                   <AccordionContent className="flex flex-col gap-4 text-balance">
                     <p>
-                      We stand behind our products with a comprehensive 30-day return
-                      policy. If you&apos;re not completely satisfied, simply return the
-                      item in its original condition.
+                      Tech Stack: Figma, NEXT.JS TailwindCSS
                     </p>
                     <p>
-                      Our hassle-free return process includes free return shipping and
-                      full refunds processed within 48 hours of receiving the returned
-                      item.
+                      A landing page for a fictional AI company, designed in Figma and implemented in Next.js with Tailwind CSS.
+                    </p>
+                  </AccordionContent>
+                </AccordionItem>
+                <AccordionItem value="item-4">
+                  <AccordionTrigger className='cursor-pointer'>Shopping cart program</AccordionTrigger>
+                  <AccordionContent className="flex flex-col gap-4 text-balance">
+                    <p>
+                      Tech Stack: MongoDb, React JS, Node Js, Express JS, TailwindCSS
+                    </p>
+                    <p>
+                      A shopping cart program that allows users to add, remove, and view products in their cart.
                     </p>
                   </AccordionContent>
                 </AccordionItem>
