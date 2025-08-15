@@ -13,6 +13,7 @@ import { CgArrowTopRightO } from "react-icons/cg";
 import Marquee from 'react-fast-marquee';
 import { Typewriter } from 'react-simple-typewriter';
 
+
 const BentoGrid = () => {
 
 
@@ -241,7 +242,7 @@ const BentoGrid = () => {
             <div className='flex flex-col mr-10'>
               <img src="https://ghchart.rshah.org/VrajVed" alt="VrajVed's Github chart" className='saturate h-auto' />
             </div>
-              <img src="https://github-readme-stats.vercel.app/api?username=VrajVed&theme=transparent&hide_border=true&&show_icons=true" alt="VrajVed's Github stats" className='h-28 grayscale' />
+              <img src="https://github-readme-stats.vercel.app/api?username=VrajVed&theme=transparent&hide_border=true&&show_icons=true" alt="VrajVed's Github stats" className='h-28' />
           </motion.div>
         </div>
       </div>
