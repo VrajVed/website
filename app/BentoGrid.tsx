@@ -1,5 +1,5 @@
 "use client";
-import Link from 'next/link'
+// import Link from 'next/link'
 import { motion } from 'motion/react';
 import { LuExternalLink } from "react-icons/lu";
 import React from 'react'
@@ -18,6 +18,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "./components/ui/accordion"
+import Image from 'next/image';
 
 
 const BentoGrid = () => {
