@@ -212,7 +212,7 @@ const BentoGrid = () => {
             </Marquee>
           </motion.div>
           <motion.div
-            className=' overflow-hidden overflow-y-scroll col-span-4 row-span-2 col-start-4 row-start-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center cursor-pointer p-1'
+            className=' overflow-hidden overflow-y-scroll col-span-4 row-span-2 col-start-4 row-start-2 border-2 bg-neutral backdrop-blur-md rounded-3xl flex justify-center items-center cursor-pointer p-1 scrollbar-none'
             whileHover={{
               scale: 1.05,
               transition: {
