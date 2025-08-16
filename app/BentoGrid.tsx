@@ -224,7 +224,7 @@ const BentoGrid = () => {
             }}
           >
             <div className='w-full p-10'>
-              <h1 className='font-semibold text-xl underline'>Projects:</h1>
+              <h1 className='font-semibold text-xl p-3 mt-10 underline'>Projects:</h1>
               <Accordion
                 type="single"
                 collapsible
