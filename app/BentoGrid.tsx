@@ -8,7 +8,7 @@ import { RiTwitterXFill, RiNextjsFill, RiTailwindCssFill } from "react-icons/ri"
 import { FaYoutube, FaGithub, FaReact, FaNodeJs, FaPython, FaGitAlt } from "react-icons/fa";
 import { SiKofi, SiMongodb, SiExpress, SiObsidian } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
-import { CgArrowTopRightO } from "react-icons/cg";
+// import { CgArrowTopRightO } from "react-icons/cg";
 import Marquee from 'react-fast-marquee';
 import { Typewriter } from 'react-simple-typewriter';
 import {
@@ -22,9 +22,9 @@ import {
 const BentoGrid = () => {
 
 
-  const handleClick = () => {
-    console.log("Clicked on Projects");
-  };
+  // const handleClick = () => {
+  //   console.log("Clicked on Projects");
+  // };
 
  
   return (
@@ -49,8 +49,8 @@ const BentoGrid = () => {
             }}
           >
             <div className='p-4'>
-              <img src="./assets/hotplate.png" className="rounded-[50%] w-30 h-30 m-10 " />
-              <h1 className='text-2xl'>Hey there, I'm <span className='font-bold'>Vraj Ved</span></h1>
+              <img src="./assets/hotplate.png" className="rounded-[50%] w-30 h-30 m-10 " alt='profile picture' />
+              <h1 className='text-2xl'>Hey there, I am <span className='font-bold'>Vraj Ved</span></h1>
               <p className=''>- A forever learner familiar in many in-demand technologies,</p>
               <p className=''>- A passionate FullStack Developer interested in all things computers.</p>
               <motion.a 
@@ -249,7 +249,7 @@ const BentoGrid = () => {
                     </p>
                     <p>
                       A command-line interface that provides a new quote every time
-                      you run the programD.
+                      you run the program.
                     </p>
                   </AccordionContent>
                 </AccordionItem>
@@ -299,7 +299,7 @@ const BentoGrid = () => {
             <div className='flex flex-col mr-10'>
               <img src="https://ghchart.rshah.org/VrajVed" alt="VrajVed's Github chart" className='saturate h-auto' />
             </div>
-              <img src="https://github-readme-stats.vercel.app/api?username=VrajVed&theme=transparent&hide_border=true&&show_icons=true" alt="VrajVed's Github stats" className='h-28' />
+              <img src="https://github-readme-stats.vercel.app/api?username=VrajVed&theme=transparent&hide_border=true&show_icons=true" alt="VrajVed's Github stats" className='h-28' />
           </motion.div>
         </div>
       </div>
