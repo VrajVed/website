@@ -34,8 +34,8 @@ const BentoGrid = () => {
                           sm:w-[408px] sm:h-[408px] sm:top-[100px]
                           md:w-[500px] md:h-[500px] md:top-[-250px] md:right-[100px]
                           absolute blur-[100px]'/>
-      <div className='h-screen w-full flex justify-center items-center p-30 z-50'>
-        <div className='grid h-full w-full grid-cols-10 grid-rows-5 gap-4'>
+      <div className='h-screen w-full md:flex justify-center items-center p-30 z-50'>
+        <div className='grid h-full w-full grid-cols-1 auto-rows-auto lg:grid-cols-10 lg:grid-rows-5 sm:grid-cols-6 sm:auto-rows-min  gap-4'>
           <motion.div 
             className='col-span-3 row-span-4 bg-neutral backdrop-blur-md border-2 rounded-3xl flex justify-center items-center'
             whileHover={{
