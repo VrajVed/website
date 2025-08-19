@@ -17,6 +17,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "./components/ui/accordion"
+import { GitCal } from './components/GitCal.tsx';
 
 
 const BentoGrid = () => {
@@ -54,7 +55,7 @@ const BentoGrid = () => {
               <p className=''>- A forever learner familiar in many in-demand technologies,</p>
               <p className=''>- A passionate FullStack Developer interested in all things computers.</p>
               <motion.a 
-                href='https://drive.google.com/file/d/1lWtWLmpp-31Zu85r-WV9CjsXlV2qtQ73/view?usp=sharing' target='_blank' className=' text-center flex cursor-pointer mt-10 p-4 text-xs bg-violet-400/80 mt-4 flex rounded-md cursor-pointer' 
+                href='https://drive.google.com/file/d/1lWtWLmpp-31Zu85r-WV9CjsXlV2qtQ73/view?usp=sharing' target='_blank' className=' text-center flex cursor-pointer p-4 text-xs bg-violet-400/80 mt-4  rounded-md ' 
                 whileHover={{
                   translateY: '-10px',
                   transition: {
@@ -297,7 +298,7 @@ const BentoGrid = () => {
               <p className='text-xs'>I hone my skills through consistent contributions to open-source projects and personal repositories.</p>
             </div>
             <div className='flex flex-col mr-10'>
-              <img src="https://ghchart.rshah.org/VrajVed" alt="VrajVed's Github chart" className='saturate h-auto' />
+              <GitCal />
             </div>
               <img src="https://github-readme-stats.vercel.app/api?username=VrajVed&theme=transparent&hide_border=true&show_icons=true" alt="VrajVed's Github stats" className='h-28' />
           </motion.div>
