@@ -17,7 +17,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "./components/ui/accordion"
-// import { GitCal } from './components/GitCal';
+import { GitCal } from './components/GitCal';
 
 
 const BentoGrid = () => {
@@ -297,7 +297,7 @@ const BentoGrid = () => {
               <p className='text-xs'>I hone my skills through consistent contributions to open-source projects and personal repositories.</p>
             </div>
             <div className='flex flex-col mr-10'>
-              {/* <GitCal /> */}
+              <GitCal />
             </div>
               <img src="https://github-readme-stats.vercel.app/api?username=VrajVed&theme=transparent&hide_border=true&show_icons=true" alt="VrajVed's Github stats" className='h-28' />
           </motion.div>
